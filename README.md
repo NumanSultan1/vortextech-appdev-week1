@@ -1,17 +1,37 @@
-# vortextech_appdev_week1
+# Vortex Tech App Dev Internship — Week 1
 
-A new Flutter project.
+## Static Mobile UI Screen (Flutter)
 
-## Getting Started
+A single, static login screen built with Flutter as part of the Week 1 task for the Vortex Tech App Development Internship. The focus of this task is clean layout and widget structure — no business logic or interactivity yet.
 
-This project is a starting point for a Flutter application.
+## 🧱 What Was Built
 
-A few resources to get you started if this is your first Flutter project:
+A login screen containing:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- App logo (icon in a rounded container)
+- Welcome heading + subtitle text
+- Email input field
+- Password input field (obscured)
+- "Forgot password?" link
+- Login button
+- "Don't have an account? Sign Up" row
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
+```
+vortextech_appdev_week1/
+├── lib/
+│   └── main.dart        # Entire UI screen
+├── pubspec.yaml
+└── README.md
+```
+
+
+
+
+## 📌 Notes
+
+This screen is intentionally static — no form validation, state management, or navigation has been added.
+
+
+**Vortex Tech · App Development Internship 2026**
