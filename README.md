@@ -26,8 +26,15 @@ vortextech_appdev_week1/
 └── README.md
 ```
 
+## 🚀 How to Run
+```bash
+git clone https://github.com/NumanSultan1/vortextech-appdev-week1.git
+cd vortextech-appdev-week1
+flutter pub get
+flutter run
+```
 
-
+> 📸 _Screenshot coming soon._
 
 ## 📌 Notes
 
